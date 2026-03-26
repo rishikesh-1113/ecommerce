@@ -1,8 +1,12 @@
 import React from 'react'
+import {ClerkProvider} from "@clerk/nextjs"
 
-function Layout() {
+
+function Layout({children}:{children:React.ReactNode}) {
   return (
-    <div>Layout</div>
+    <ClerkProvider>
+        <main>{children}</main>
+    </ClerkProvider>
   )
 }
 
